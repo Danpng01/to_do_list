@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" th:href="@{/style.css}">
+    <title>#users to do list</title>
+</head>
+<body>
+<h1 th:text="${user} + ''s To-do List for ' +  ${date}"> To Do List </h1>
+<h3>Good #mornign afternoon # user, # if list then here are your outstanding tasks for the day, # else congrats! You have completed all outstanding tasks for the day</h3>
+</body>
+</html>
